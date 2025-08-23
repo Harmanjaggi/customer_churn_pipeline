@@ -1,27 +1,27 @@
-2025-08-23 23:12:42,061 - INFO - 🚀 Starting data tracking process...
-2025-08-23 23:12:42,062 - ERROR - ❌ No timestamped dataset found in data/raw/parquet.
-2025-08-23 23:12:42,076 - ERROR - ❌ ERROR: git ls-files --error-unmatch data/raw
+2025-08-23 23:52:12,623 - INFO - 🚀 Starting data tracking process...
+2025-08-23 23:52:12,623 - ERROR - ❌ No timestamped dataset found in data/raw/parquet.
+2025-08-23 23:52:12,636 - ERROR - ❌ ERROR: git ls-files --error-unmatch data/raw
 error: pathspec 'data/raw' did not match any file(s) known to git
 Did you forget to 'git add'?
 
-2025-08-23 23:12:42,087 - ERROR - ❌ ERROR: git ls-files --error-unmatch data/processed
+2025-08-23 23:52:12,647 - ERROR - ❌ ERROR: git ls-files --error-unmatch data/processed
 error: pathspec 'data/processed' did not match any file(s) known to git
 Did you forget to 'git add'?
 
-2025-08-23 23:12:42,619 - INFO - ✅ SUCCESS: dvc add data/raw
-2025-08-23 23:12:42,635 - INFO - ✅ SUCCESS: git add data/raw.dvc
-2025-08-23 23:12:42,657 - ERROR - ❌ ERROR: git commit -m 'Tracked data/raw with DVC'
+2025-08-23 23:52:13,243 - INFO - ✅ SUCCESS: dvc add data/raw
+2025-08-23 23:52:13,259 - INFO - ✅ SUCCESS: git add data/raw.dvc
+2025-08-23 23:52:13,280 - ERROR - ❌ ERROR: git commit -m 'Tracked data/raw with DVC'
 
-2025-08-23 23:12:43,095 - INFO - ✅ SUCCESS: dvc add data/processed
-2025-08-23 23:12:43,109 - INFO - ✅ SUCCESS: git add data/processed.dvc
-2025-08-23 23:12:43,132 - INFO - ✅ SUCCESS: git commit -m 'Tracked data/processed with DVC'
-2025-08-23 23:12:43,558 - INFO - ✅ SUCCESS: dvc add data/features
-2025-08-23 23:12:43,571 - INFO - ✅ SUCCESS: git add data/features.dvc
-2025-08-23 23:12:43,593 - INFO - ✅ SUCCESS: git commit -m 'Tracked data/features with DVC'
-2025-08-23 23:12:44,033 - INFO - ✅ SUCCESS: dvc add data/transformed
-2025-08-23 23:12:44,049 - INFO - ✅ SUCCESS: git add data/transformed.dvc
-2025-08-23 23:12:44,069 - ERROR - ❌ ERROR: git commit -m 'Tracked data/transformed with DVC'
+2025-08-23 23:52:13,732 - INFO - ✅ SUCCESS: dvc add data/processed
+2025-08-23 23:52:13,746 - INFO - ✅ SUCCESS: git add data/processed.dvc
+2025-08-23 23:52:13,770 - INFO - ✅ SUCCESS: git commit -m 'Tracked data/processed with DVC'
+2025-08-23 23:52:14,209 - INFO - ✅ SUCCESS: dvc add data/features
+2025-08-23 23:52:14,222 - INFO - ✅ SUCCESS: git add data/features.dvc
+2025-08-23 23:52:14,244 - INFO - ✅ SUCCESS: git commit -m 'Tracked data/features with DVC'
+2025-08-23 23:52:14,682 - INFO - ✅ SUCCESS: dvc add data/transformed
+2025-08-23 23:52:14,696 - INFO - ✅ SUCCESS: git add data/transformed.dvc
+2025-08-23 23:52:14,712 - ERROR - ❌ ERROR: git commit -m 'Tracked data/transformed with DVC'
 
-2025-08-23 23:12:45,445 - INFO - ✅ SUCCESS: git push origin main
-2025-08-23 23:12:45,776 - INFO - ✅ SUCCESS: dvc push
-2025-08-23 23:12:45,776 - INFO - 🚀 All dataset versions tracked & pushed successfully.
+2025-08-23 23:52:16,119 - INFO - ✅ SUCCESS: git push origin main
+2025-08-23 23:52:16,473 - INFO - ✅ SUCCESS: dvc push
+2025-08-23 23:52:16,473 - INFO - 🚀 All dataset versions tracked & pushed successfully.
