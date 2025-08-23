@@ -1,0 +1,53 @@
+# Byte-compiled / Python cache
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Distribution / packaging
+*.egg
+*.egg-info/
+dist/
+build/
+*.whl
+
+# Virtual environments
+venv/
+env/
+.venv/
+.env/
+*.conda
+*.env
+
+# Conda
+*.conda
+*.yaml
+conda-meta/
+
+# Jupyter / IPython
+.ipynb_checkpoints/
+*.ipynb
+
+# Logs and databases
+*.log
+*.sqlite3
+*.db
+*.db-journal
+
+# MLflow
+mlruns/
+mlruns/*/artifacts/
+mlruns/*/metrics/
+mlruns/*/params/
+mlruns/*/tags/
+
+# Airflow
+airflow.cfg
+airflow.db
+logs/
+dags/*.pyc
+__pycache__/
+
+# OS generated
+.DS_Store
+Thumbs.db
+*.swp
