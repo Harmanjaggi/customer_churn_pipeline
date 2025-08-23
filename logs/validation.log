@@ -18,3 +18,7 @@
 2025-08-23 19:25:23,288 - INFO - 📊 Data Quality Report saved: reports/data_quality_report.csv
 2025-08-23 20:21:33,009 - INFO - ✅ Loading latest Parquet file: data/processed/parquet/2025-08-23/customer_churn_raw_2025-08-23_20-21.parquet
 2025-08-23 20:21:33,111 - INFO - 📊 Data Quality Report saved: reports/data_quality_report.csv
+2025-08-23 22:21:35,078 - INFO - ✅ Loading latest Parquet file: data/processed/parquet/2025-08-23/customer_churn_raw_2025-08-23_22-21.parquet
+2025-08-23 22:21:35,187 - INFO - 📊 Data Quality Report saved: reports/data_quality_report.csv
+2025-08-23 22:22:49,523 - INFO - ✅ Loading latest Parquet file: data/processed/parquet/2025-08-23/customer_churn_raw_2025-08-23_22-22.parquet
+2025-08-23 22:22:49,642 - INFO - 📊 Data Quality Report saved: reports/data_quality_report.csv

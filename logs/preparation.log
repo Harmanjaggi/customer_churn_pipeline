@@ -86,3 +86,19 @@
 2025-08-23 20:21:36,720 - INFO - Using categorical units to plot a list of strings that are all parsable as floats or dates. If these strings should be plotted as numbers, cast to the appropriate data type before plotting.
 2025-08-23 20:21:36,728 - INFO - Using categorical units to plot a list of strings that are all parsable as floats or dates. If these strings should be plotted as numbers, cast to the appropriate data type before plotting.
 2025-08-23 20:21:36,846 - INFO - ✅ Visualizations generated successfully.
+2025-08-23 22:21:37,943 - INFO - ✅ Loading latest Parquet file: data/processed/parquet/2025-08-23/customer_churn_raw_2025-08-23_22-21.parquet
+2025-08-23 22:21:38,355 - INFO - ✅ Data Preparation Completed Successfully.
+2025-08-23 22:21:38,363 - INFO - 📂 Prepared Data Saved: data/processed/parquet/2025-08-23/customer_churn_prepared.parquet
+2025-08-23 22:21:38,667 - INFO - Using categorical units to plot a list of strings that are all parsable as floats or dates. If these strings should be plotted as numbers, cast to the appropriate data type before plotting.
+2025-08-23 22:21:38,675 - INFO - Using categorical units to plot a list of strings that are all parsable as floats or dates. If these strings should be plotted as numbers, cast to the appropriate data type before plotting.
+2025-08-23 22:21:38,752 - INFO - Using categorical units to plot a list of strings that are all parsable as floats or dates. If these strings should be plotted as numbers, cast to the appropriate data type before plotting.
+2025-08-23 22:21:38,761 - INFO - Using categorical units to plot a list of strings that are all parsable as floats or dates. If these strings should be plotted as numbers, cast to the appropriate data type before plotting.
+2025-08-23 22:21:38,880 - INFO - ✅ Visualizations generated successfully.
+2025-08-23 22:22:52,312 - INFO - ✅ Loading latest Parquet file: data/processed/parquet/2025-08-23/customer_churn_raw_2025-08-23_22-22.parquet
+2025-08-23 22:22:52,696 - INFO - ✅ Data Preparation Completed Successfully.
+2025-08-23 22:22:52,704 - INFO - 📂 Prepared Data Saved: data/processed/parquet/2025-08-23/customer_churn_prepared.parquet
+2025-08-23 22:22:53,014 - INFO - Using categorical units to plot a list of strings that are all parsable as floats or dates. If these strings should be plotted as numbers, cast to the appropriate data type before plotting.
+2025-08-23 22:22:53,023 - INFO - Using categorical units to plot a list of strings that are all parsable as floats or dates. If these strings should be plotted as numbers, cast to the appropriate data type before plotting.
+2025-08-23 22:22:53,089 - INFO - Using categorical units to plot a list of strings that are all parsable as floats or dates. If these strings should be plotted as numbers, cast to the appropriate data type before plotting.
+2025-08-23 22:22:53,098 - INFO - Using categorical units to plot a list of strings that are all parsable as floats or dates. If these strings should be plotted as numbers, cast to the appropriate data type before plotting.
+2025-08-23 22:22:53,216 - INFO - ✅ Visualizations generated successfully.
