@@ -8,7 +8,7 @@ import logging
 default_args = {
     'owner': 'harmansinghjaggi',
     'depends_on_past': False,
-    'start_date': datetime(2025, 8, 23),
+    'start_date': datetime(2025, 8, 22),
     'retries': 2,
     'retry_delay': timedelta(minutes=5),
 }
