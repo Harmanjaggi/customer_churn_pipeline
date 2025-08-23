@@ -1,0 +1,10 @@
+artifact_location: file:///Users/harmansinghjaggi/Documents/MTech/semester2/churn/mlruns/704158488925711915/models/m-ab6e0229c3484fa288f4e09cb235617a/artifacts
+creation_timestamp: 1755960711778
+experiment_id: '704158488925711915'
+last_updated_timestamp: 1755960713889
+model_id: m-ab6e0229c3484fa288f4e09cb235617a
+model_type: null
+name: logistic_regression
+source_run_id: da69a0417bb74628854e0c7b65ca13de
+status: 2
+status_message: null

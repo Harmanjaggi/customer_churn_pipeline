@@ -1,0 +1,6 @@
+artifact_location: file:///Users/harmansinghjaggi/Documents/MTech/semester2/churn/mlruns/704158488925711915
+creation_time: 1755960711487
+experiment_id: '704158488925711915'
+last_update_time: 1755960711487
+lifecycle_stage: active
+name: CustomerChurnModel

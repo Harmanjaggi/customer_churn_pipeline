@@ -39,3 +39,11 @@
 2025-08-23 19:04:49,053 - INFO - ✅ Data Transformation Completed Successfully.
 2025-08-23 19:04:49,064 - INFO - 📂 Transformed Data Saved: data/transformed/2025-08-23_transformed.parquet
 2025-08-23 19:04:53,419 - INFO - ✅ Data successfully stored in PostgreSQL.
+2025-08-23 19:25:27,656 - INFO - ✅ Loading prepared Parquet file: data/processed/parquet/2025-08-23/customer_churn_prepared.parquet
+2025-08-23 19:25:27,776 - INFO - ✅ Data Transformation Completed Successfully.
+2025-08-23 19:25:27,788 - INFO - 📂 Transformed Data Saved: data/transformed/2025-08-23_transformed.parquet
+2025-08-23 19:25:32,057 - INFO - ✅ Data successfully stored in PostgreSQL.
+2025-08-23 20:21:38,089 - INFO - ✅ Loading prepared Parquet file: data/processed/parquet/2025-08-23/customer_churn_prepared.parquet
+2025-08-23 20:21:38,226 - INFO - ✅ Data Transformation Completed Successfully.
+2025-08-23 20:21:38,238 - INFO - 📂 Transformed Data Saved: data/transformed/2025-08-23_transformed.parquet
+2025-08-23 20:21:42,733 - INFO - ✅ Data successfully stored in PostgreSQL.
