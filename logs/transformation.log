@@ -9,3 +9,14 @@
 2025-08-23 17:15:05,793 - INFO - ✅ Loading prepared Parquet file: data/processed/parquet/2025-08-23/customer_churn_prepared.parquet
 2025-08-23 17:15:05,911 - INFO - ✅ Data Transformation Completed Successfully.
 2025-08-23 17:15:05,921 - INFO - 📂 Transformed Data Saved: data/transformed/2025-08-23_transformed.parquet
+2025-08-23 17:29:48,195 - INFO - ✅ Loading prepared Parquet file: data/processed/parquet/2025-08-23/customer_churn_prepared.parquet
+2025-08-23 17:29:48,367 - INFO - ✅ Data Transformation Completed Successfully.
+2025-08-23 17:29:48,384 - INFO - 📂 Transformed Data Saved: data/transformed/2025-08-23_transformed.parquet
+2025-08-23 17:31:11,535 - INFO - ✅ Loading prepared Parquet file: data/processed/parquet/2025-08-23/customer_churn_prepared.parquet
+2025-08-23 17:31:11,700 - INFO - ✅ Data Transformation Completed Successfully.
+2025-08-23 17:31:11,717 - INFO - 📂 Transformed Data Saved: data/transformed/2025-08-23_transformed.parquet
+2025-08-23 17:31:15,824 - INFO - ✅ Data successfully stored in PostgreSQL.
+2025-08-23 17:53:59,024 - INFO - ✅ Loading prepared Parquet file: data/processed/parquet/2025-08-23/customer_churn_prepared.parquet
+2025-08-23 17:53:59,142 - INFO - ✅ Data Transformation Completed Successfully.
+2025-08-23 17:53:59,154 - INFO - 📂 Transformed Data Saved: data/transformed/2025-08-23_transformed.parquet
+2025-08-23 17:54:03,386 - INFO - ✅ Data successfully stored in PostgreSQL.

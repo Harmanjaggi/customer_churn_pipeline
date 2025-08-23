@@ -17,7 +17,10 @@ MODELS_DIR = "models/"
 REPORTS_DIR = "reports/"
 os.makedirs(MODELS_DIR, exist_ok=True)
 os.makedirs(REPORTS_DIR, exist_ok=True)
- 
+
+# Set MLflow experiment
+mlflow.set_experiment("CustomerChurnModel")  # Create or use existing experiment
+
 # Load Latest Feature Data
 def get_latest_feature_file():
     """Finds the latest feature dataset."""
@@ -36,10 +39,24 @@ def load_features():
 # Train & Evaluate Model
 def train_model(df):
     """Trains different models and logs results in MLflow."""
- 
+
+    # Convert all boolean-like strings to integers
+    bool_cols = df.select_dtypes(include="object").columns
+    for col in bool_cols:
+        df[col] = df[col].map({
+            "true": 1, "false": 0, 
+            "Yes": 1, "No": 0, 
+            "No internet service": 0, 
+            "No phone service": 0
+        }).fillna(df[col])  # leave numeric columns unchanged
+
+    # Ensure all columns are numeric except target
+    df = df.apply(pd.to_numeric, errors='ignore')
+
     # Define Target & Features
     X = df.drop(columns=["Churn"])
-    y = df["Churn"]
+    y = df["Churn"].astype(int)  # ensure target is numeric
+
     X_train, X_test, y_train, y_test = train_test_split(X, y, test_size=0.2, random_state=42)
  
     # Define models to train
@@ -76,7 +93,7 @@ def train_model(df):
             })
  
             # Define fixed model filename (overwrite existing file)
-            model_filename = f"{MODELS_DIR}/{model_name.lower().replace(' ', '_')}.pkl"
+            model_filename = os.path.join(MODELS_DIR, f"{model_name.lower().replace(' ', '_')}.pkl")
             with open(model_filename, "wb") as f:
                 pickle.dump(model, f)
  
@@ -92,7 +109,7 @@ def train_model(df):
             print(f"Model saved : {model_filename}")
  
             # Define fixed report filename (overwrite existing file)
-            report_filename = f"{REPORTS_DIR}/{model_name.lower().replace(' ', '_')}.txt"
+            report_filename = os.path.join(REPORTS_DIR, f"{model_name.lower().replace(' ', '_')}.txt")
             with open(report_filename, "w") as report_file:  # "w" mode replaces old content
                 report_file.write(f"Model: {model_name}\n")
                 report_file.write(f"Accuracy: {accuracy:.4f}\n")

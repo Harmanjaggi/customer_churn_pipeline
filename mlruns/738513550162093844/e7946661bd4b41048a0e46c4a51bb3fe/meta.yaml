@@ -1,0 +1,14 @@
+artifact_uri: file:///Users/harmansinghjaggi/Documents/MTech/semester2/churn/mlruns/738513550162093844/e7946661bd4b41048a0e46c4a51bb3fe/artifacts
+end_time: 1755951524803
+entry_point_name: ''
+experiment_id: '738513550162093844'
+lifecycle_stage: active
+run_id: e7946661bd4b41048a0e46c4a51bb3fe
+run_name: clumsy-hen-903
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1755951522376
+status: 3
+tags: []
+user_id: harmansinghjaggi

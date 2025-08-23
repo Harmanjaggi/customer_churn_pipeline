@@ -4,3 +4,5 @@
 2025-03-15 07:29:14,596 - INFO - 📊 Data Quality Report saved: reports/data_quality_report.csv
 2025-08-23 17:14:45,862 - INFO - ✅ Loading latest Parquet file: data/processed/parquet/2025-08-23/customer_churn_raw_2025-08-23_17-14.parquet
 2025-08-23 17:14:46,072 - INFO - 📊 Data Quality Report saved: reports/data_quality_report.csv
+2025-08-23 17:53:54,568 - INFO - ✅ Loading latest Parquet file: data/processed/parquet/2025-08-23/customer_churn_raw_2025-08-23_17-53.parquet
+2025-08-23 17:53:54,671 - INFO - 📊 Data Quality Report saved: reports/data_quality_report.csv

@@ -1,7 +1,7 @@
-import pyodbc
+import psycopg2
 import pandas as pd
 import os
-import datetime
+from datetime import datetime
 
 # ✅ Define Paths
 FEATURE_DIR = "data/features/"
@@ -9,14 +9,14 @@ os.makedirs(FEATURE_DIR, exist_ok=True)
 
 # ✅ Database Connection Function
 def get_db_connection():
-    """Establishes a connection to SQL Server."""
+    """Establishes a connection to PostgreSQL."""
     try:
-        conn = pyodbc.connect(
-            'DRIVER={ODBC Driver 17 for SQL Server};'
-            'SERVER=192.168.29.40;'
-            'DATABASE=PG;'
-            'UID=bits;'
-            'PWD=mnblkj147'
+        conn = psycopg2.connect(
+            host="localhost",
+            database="customer_churn_db",
+            user="churn_user",
+            password="REDACTED_SECRET",
+            port=5432
         )
         return conn
     except Exception as e:
@@ -32,26 +32,27 @@ def fetch_all_features():
 
     query = """
     SELECT 
-      [gender]
-      ,[SeniorCitizen]
-      ,[Partner]
-      ,[Dependents]
-      ,[tenure]
-      ,[PhoneService]
-      ,[Churn]
-      ,[MultipleLines_No phone service]
-      ,[MultipleLines_Yes]
-      ,[InternetService_Fiber optic]
-      ,[InternetService_No]
-      ,[OnlineSecurity_No internet service]
-      ,[OnlineSecurity_Yes]
-      ,[OnlineBackup_No internet service]
-      ,[OnlineBackup_Yes]
-      ,[last_purchase_recency]
-      ,[engagement_score]
-      ,[total_services_used]
-      ,[high_support_calls]
-    FROM FeatureStore ORDER BY CreatedAt DESC;
+        "gender",
+        "SeniorCitizen",
+        "Partner",
+        "Dependents",
+        "tenure",
+        "PhoneService",
+        "Churn",
+        "MultipleLines_No phone service",
+        "MultipleLines_Yes",
+        "InternetService_Fiber optic",
+        "InternetService_No",
+        "OnlineSecurity_No internet service",
+        "OnlineSecurity_Yes",
+        "OnlineBackup_No internet service",
+        "OnlineBackup_Yes",
+        "last_purchase_recency",
+        "engagement_score",
+        "total_services_used",
+        "high_support_calls"
+    FROM public.featurestore
+    ORDER BY "createdat" DESC;
     """
 
     df = pd.read_sql(query, conn)
@@ -61,7 +62,7 @@ def fetch_all_features():
 # ✅ Store Features in Parquet
 def store_features(df):
     """Stores retrieved features as a Parquet file with versioning."""
-    timestamp = datetime.datetime.now().strftime("%Y-%m-%d_%H-%M")
+    timestamp = datetime.now().strftime("%Y-%m-%d_%H-%M")
     feature_file_path = os.path.join(FEATURE_DIR, f"customer_churn_features_{timestamp}.parquet")
 
     df.to_parquet(feature_file_path, index=False)

@@ -6,3 +6,12 @@
 2025-03-15 07:32:41,248 - INFO - ✅ Feature Store & Metadata Tables Created Successfully.
 2025-03-15 07:33:57,281 - INFO - ✅ Features successfully stored in SQL Server.
 2025-03-15 07:33:57,409 - INFO - ✅ Feature metadata stored successfully.
+2025-08-23 17:31:36,324 - INFO - ✅ Loading transformed data from: data/transformed/2025-08-23_transformed.parquet
+2025-08-23 17:34:06,205 - INFO - ✅ Loading transformed data from: data/transformed/2025-08-23_transformed.parquet
+2025-08-23 17:34:06,390 - INFO - ✅ Feature Store & Metadata Tables Created Successfully.
+2025-08-23 17:34:09,854 - INFO - ✅ Features successfully stored in PostgreSQL.
+2025-08-23 17:34:09,860 - INFO - ✅ Feature metadata stored successfully.
+2025-08-23 17:54:03,891 - INFO - ✅ Loading transformed data from: data/transformed/2025-08-23_transformed.parquet
+2025-08-23 17:54:04,009 - INFO - ✅ Feature Store & Metadata Tables Created Successfully.
+2025-08-23 17:54:07,637 - INFO - ✅ Features successfully stored in PostgreSQL.
+2025-08-23 17:54:07,646 - INFO - ✅ Feature metadata stored successfully.

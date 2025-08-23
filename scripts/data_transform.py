@@ -1,9 +1,10 @@
 import pandas as pd
 import numpy as np
-import pyodbc
+import psycopg2
+from psycopg2 import sql
 import os
 import logging
-from sklearn.preprocessing import StandardScaler, MinMaxScaler
+from sklearn.preprocessing import MinMaxScaler
 
 # ✅ Configure logging
 LOG_DIR = "logs"
@@ -46,24 +47,15 @@ def transform_data(df):
     # ✅ 2️⃣ Engagement Score (Sum of subscribed services → Already encoded as 0/1)
     service_cols = [col for col in df.columns if "OnlineSecurity" in col or "OnlineBackup" in col or "PhoneService" in col or "MultipleLines" in col]
     if service_cols:
+        df["engagement_score"] = df[service_cols].sum(axis=1)
+        df["total_services_used"] = df[service_cols].sum(axis=1)
 
-        df["engagement_score"] = df[service_cols].sum(axis=1)  # Sum of binary 1s
-        df["total_services_used"] = df[service_cols].sum(axis=1)  # Same logic
-
-    # ✅ 3️⃣ Spending Features
-   # df["total_spend"] = df["tenure"] * 50  # Assume avg spend of $50/month
-   # df["customer_tenure_years"] = df["tenure"] / 12  # Convert months to years  
-
-    # ✅ 4️⃣ High Support Calls (Flagging risky customers)
+    # ✅ 3️⃣ High Support Calls (Flagging risky customers)
     if "OnlineSecurity_Yes" in df.columns:
         df["high_support_calls"] = np.where(df["OnlineSecurity_Yes"] == 0, 1, 0)
 
-    # ✅ Scaling Numerical Features
+    # ✅ Scaling Numerical Features (Min-Max Scaling)
     numerical_cols = df.select_dtypes(include=["int64", "float64"]).columns.tolist()
-    #scaler = StandardScaler()
-    #df[numerical_cols] = scaler.fit_transform(df[numerical_cols])
-
-    # ✅ Normalization (Min-Max Scaling)
     minmax_scaler = MinMaxScaler()
     df[numerical_cols] = minmax_scaler.fit_transform(df[numerical_cols])
 
@@ -84,54 +76,57 @@ def save_transformed_data(df):
     print(f"✅ Transformed Data Saved at: {transformed_file_path}")
 
 def store_in_sql(df):
-    """Stores transformed data into SQL Server with table recreation & truncation."""
-    conn = pyodbc.connect(
-        'DRIVER={ODBC Driver 17 for SQL Server};'
-        'SERVER=192.168.29.40;'
-        'DATABASE=PG;'
-        'UID=bits;'
-        'PWD=mnblkj147'
+    """Stores transformed data into PostgreSQL."""
+    conn = psycopg2.connect(
+        host="localhost",
+        dbname="customer_churn_db",
+        user="churn_user",
+        password="REDACTED_SECRET",
+        port=5432
     )
     cursor = conn.cursor()
     
-    table_name = "CustomerChurnTransformed"
+    table_name = "customer_churn_transformed"
 
     # ✅ Drop table if exists
-    drop_table_sql = f"IF OBJECT_ID('{table_name}', 'U') IS NOT NULL DROP TABLE {table_name};"
-    cursor.execute(drop_table_sql)
+    cursor.execute(sql.SQL("DROP TABLE IF EXISTS {}").format(sql.Identifier(table_name)))
     conn.commit()
 
-    # ✅ Create Table Dynamically Based on DataFrame Columns
-    column_definitions = []
+    # ✅ Create table dynamically based on DataFrame columns
+    column_defs = []
     for col in df.columns:
         if df[col].dtype == "int64":
-            col_type = "INT"
+            col_type = "INTEGER"
         elif df[col].dtype == "float64":
-            col_type = "FLOAT"
+            col_type = "REAL"
         else:
-            col_type = "NVARCHAR(255)"  # Default to string
-        column_definitions.append(f"[{col}] {col_type}")
+            col_type = "TEXT"
+        # Use Identifier to safely quote column names
+        column_defs.append(sql.SQL("{} {}").format(sql.Identifier(col), sql.SQL(col_type)))
 
-    create_table_sql = f"""
-    CREATE TABLE {table_name} (
-        {', '.join(column_definitions)}
-    );
-    """
+    create_table_sql = sql.SQL("CREATE TABLE {} ({})").format(
+        sql.Identifier(table_name),
+        sql.SQL(", ").join(column_defs)
+    )
     cursor.execute(create_table_sql)
     conn.commit()
 
-    # ✅ Insert Data Dynamically
-    column_names = ", ".join([f"[{col}]" for col in df.columns])
-    placeholders = ", ".join(["?" for _ in df.columns])
-    insert_sql = f"INSERT INTO {table_name} ({column_names}) VALUES ({placeholders})"
-
+    # ✅ Insert data dynamically
     for _, row in df.iterrows():
-        cursor.execute(insert_sql, tuple(row))
+        cols = list(row.index)
+        values = [row[col] for col in cols]
+        insert_sql = sql.SQL("INSERT INTO {} ({}) VALUES ({})").format(
+            sql.Identifier(table_name),
+            sql.SQL(', ').join(map(sql.Identifier, cols)),
+            sql.SQL(', ').join(sql.Placeholder() * len(cols))
+        )
+        cursor.execute(insert_sql, values)
 
     conn.commit()
+    cursor.close()
     conn.close()
-    logging.info("✅ Data successfully stored in SQL Server.")
-    print("✅ Data successfully stored in SQL Server.")
+    logging.info("✅ Data successfully stored in PostgreSQL.")
+    print("✅ Data successfully stored in PostgreSQL.")
 
 if __name__ == "__main__":
     df = load_data()

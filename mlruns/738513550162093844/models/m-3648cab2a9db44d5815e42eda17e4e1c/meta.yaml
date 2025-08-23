@@ -1,0 +1,10 @@
+artifact_location: file:///Users/harmansinghjaggi/Documents/MTech/semester2/churn/mlruns/738513550162093844/models/m-3648cab2a9db44d5815e42eda17e4e1c/artifacts
+creation_timestamp: 1755951855293
+experiment_id: '738513550162093844'
+last_updated_timestamp: 1755951857490
+model_id: m-3648cab2a9db44d5815e42eda17e4e1c
+model_type: null
+name: random_forest
+source_run_id: a8ec916f56e24ecca08e9bfd9599da9c
+status: 2
+status_message: null

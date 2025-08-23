@@ -1,5 +1,5 @@
 Model: Logistic Regression
-Accuracy: 0.6090
-Precision: 0.6007
-Recall: 0.6088
-F1 Score: 0.6047
+Accuracy: 0.6265
+Precision: 0.6342
+Recall: 0.6187
+F1 Score: 0.6264
