@@ -1,0 +1,5 @@
+Model: Random Forest
+Accuracy: 0.7022
+Precision: 0.6793
+Recall: 0.7462
+F1 Score: 0.7112

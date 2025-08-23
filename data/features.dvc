@@ -1,0 +1,6 @@
+outs:
+- md5: 60a89fecaa1efe044c39946f2136a68f.dir
+  size: 638265
+  nfiles: 2
+  hash: md5
+  path: features

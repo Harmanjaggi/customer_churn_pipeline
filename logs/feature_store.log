@@ -1,0 +1,8 @@
+2025-03-15 07:16:11,316 - INFO - ✅ Loading transformed data from: data/transformed/2025-03-15_transformed.parquet
+2025-03-15 07:16:12,424 - INFO - ✅ Feature Store & Metadata Tables Created Successfully.
+2025-03-15 07:17:39,352 - INFO - ✅ Features successfully stored in SQL Server.
+2025-03-15 07:17:39,538 - INFO - ✅ Feature metadata stored successfully.
+2025-03-15 07:32:40,558 - INFO - ✅ Loading transformed data from: data/transformed/2025-03-15_transformed.parquet
+2025-03-15 07:32:41,248 - INFO - ✅ Feature Store & Metadata Tables Created Successfully.
+2025-03-15 07:33:57,281 - INFO - ✅ Features successfully stored in SQL Server.
+2025-03-15 07:33:57,409 - INFO - ✅ Feature metadata stored successfully.

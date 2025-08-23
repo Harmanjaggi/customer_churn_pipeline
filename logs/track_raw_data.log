@@ -1,0 +1,53 @@
+2025-03-15 07:19:27,258 - INFO - 🚀 Starting data tracking process...
+2025-03-15 07:19:27,259 - ERROR - ❌ Directory not found: data/raw/parquet
+2025-03-15 07:19:27,267 - ERROR - ❌ ERROR: git ls-files --error-unmatch data/raw
+error: pathspec 'data/raw' did not match any file(s) known to git
+Did you forget to 'git add'?
+
+2025-03-15 07:19:27,273 - ERROR - ❌ ERROR: git ls-files --error-unmatch data/processed
+error: pathspec 'data/processed' did not match any file(s) known to git
+Did you forget to 'git add'?
+
+2025-03-15 07:19:35,013 - INFO - ✅ SUCCESS: dvc add data/raw
+2025-03-15 07:19:35,023 - INFO - ✅ SUCCESS: git add data/raw.dvc
+2025-03-15 07:19:35,037 - ERROR - ❌ ERROR: git commit -m 'Tracked data/raw with DVC'
+
+2025-03-15 07:19:42,107 - INFO - ✅ SUCCESS: dvc add data/processed
+2025-03-15 07:19:42,124 - INFO - ✅ SUCCESS: git add data/processed.dvc
+2025-03-15 07:19:42,164 - INFO - ✅ SUCCESS: git commit -m 'Tracked data/processed with DVC'
+2025-03-15 07:19:46,751 - INFO - ✅ SUCCESS: dvc add data/features
+2025-03-15 07:19:46,772 - INFO - ✅ SUCCESS: git add data/features.dvc
+2025-03-15 07:19:46,804 - INFO - ✅ SUCCESS: git commit -m 'Tracked data/features with DVC'
+2025-03-15 07:19:53,965 - INFO - ✅ SUCCESS: dvc add data/transformed
+2025-03-15 07:19:53,978 - INFO - ✅ SUCCESS: git add data/transformed.dvc
+2025-03-15 07:19:54,223 - INFO - ✅ SUCCESS: git commit -m 'Tracked data/transformed with DVC'
+2025-03-15 07:19:56,065 - INFO - ✅ SUCCESS: git push origin main
+2025-03-15 07:20:00,118 - INFO - ✅ SUCCESS: dvc push
+2025-03-15 07:20:00,118 - INFO - 🚀 All dataset versions tracked & pushed successfully.
+2025-03-15 07:34:42,340 - INFO - 🚀 Starting data tracking process...
+2025-03-15 07:34:42,341 - ERROR - ❌ Directory not found: data/raw/parquet
+2025-03-15 07:34:42,346 - ERROR - ❌ ERROR: git ls-files --error-unmatch data/raw
+error: pathspec 'data/raw' did not match any file(s) known to git
+Did you forget to 'git add'?
+
+2025-03-15 07:34:42,357 - ERROR - ❌ ERROR: git ls-files --error-unmatch data/processed
+error: pathspec 'data/processed' did not match any file(s) known to git
+Did you forget to 'git add'?
+
+2025-03-15 07:34:51,340 - INFO - ✅ SUCCESS: dvc add data/raw
+2025-03-15 07:34:51,357 - INFO - ✅ SUCCESS: git add data/raw.dvc
+2025-03-15 07:34:51,383 - ERROR - ❌ ERROR: git commit -m 'Tracked data/raw with DVC'
+
+2025-03-15 07:35:02,848 - INFO - ✅ SUCCESS: dvc add data/processed
+2025-03-15 07:35:02,877 - INFO - ✅ SUCCESS: git add data/processed.dvc
+2025-03-15 07:35:02,932 - INFO - ✅ SUCCESS: git commit -m 'Tracked data/processed with DVC'
+2025-03-15 07:35:10,406 - INFO - ✅ SUCCESS: dvc add data/features
+2025-03-15 07:35:10,422 - INFO - ✅ SUCCESS: git add data/features.dvc
+2025-03-15 07:35:10,459 - INFO - ✅ SUCCESS: git commit -m 'Tracked data/features with DVC'
+2025-03-15 07:35:16,386 - INFO - ✅ SUCCESS: dvc add data/transformed
+2025-03-15 07:35:16,395 - INFO - ✅ SUCCESS: git add data/transformed.dvc
+2025-03-15 07:35:16,412 - ERROR - ❌ ERROR: git commit -m 'Tracked data/transformed with DVC'
+
+2025-03-15 07:35:17,922 - INFO - ✅ SUCCESS: git push origin main
+2025-03-15 07:35:21,702 - INFO - ✅ SUCCESS: dvc push
+2025-03-15 07:35:21,703 - INFO - 🚀 All dataset versions tracked & pushed successfully.

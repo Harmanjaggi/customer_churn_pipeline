@@ -1,0 +1,6 @@
+2025-03-15 07:10:02,272 - INFO - ✅ Successfully read 20000 records from data/processed/customer_churn_cleaned.csv
+2025-03-15 07:10:02,462 - INFO - 📂 First 20k records stored as Parquet: data/processed/parquet/2025-03-15/customer_churn_raw_2025-03-15_07-10.parquet
+2025-03-15 07:28:34,252 - INFO - ✅ Successfully read 20000 records from data/processed/customer_churn_cleaned.csv
+2025-03-15 07:28:34,641 - INFO - 📂 First 20k records stored as Parquet: data/processed/parquet/2025-03-15/customer_churn_raw_2025-03-15_07-28.parquet
+2025-08-23 17:14:38,128 - INFO - ✅ Successfully read 20000 records from data/processed/customer_churn_cleaned.csv
+2025-08-23 17:14:38,252 - INFO - 📂 First 20k records stored as Parquet: data/processed/parquet/2025-08-23/customer_churn_raw_2025-08-23_17-14.parquet
