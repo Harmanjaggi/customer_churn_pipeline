@@ -1,53 +1,78 @@
-# Byte-compiled / Python cache
+# ----------------
+# Python
+# ----------------
 __pycache__/
 *.py[cod]
 *$py.class
-
-# Distribution / packaging
-*.egg
-*.egg-info/
-dist/
-build/
-*.whl
 
 # Virtual environments
 venv/
 env/
 .venv/
 .env/
-*.conda
-*.env
 
-# Conda
-*.conda
-*.yaml
-conda-meta/
+# Packaging
+*.egg
+*.egg-info/
+dist/
+build/
+*.whl
 
-# Jupyter / IPython
+# Jupyter
 .ipynb_checkpoints/
 *.ipynb
 
-# Logs and databases
+# Logs
 *.log
-*.sqlite3
-*.db
-*.db-journal
+logs/
+*.out
 
+# ----------------
+# Conda
+# ----------------
+*.conda
+conda-meta/
+*.yaml
+*.yml
+
+# ----------------
 # MLflow
+# ----------------
 mlruns/
-mlruns/*/artifacts/
-mlruns/*/metrics/
-mlruns/*/params/
-mlruns/*/tags/
+mlartifacts/
 
+# ----------------
 # Airflow
+# ----------------
 airflow.cfg
 airflow.db
-logs/
+unittests.cfg
 dags/*.pyc
 __pycache__/
 
+# ----------------
+# PostgreSQL
+# ----------------
+*.sql
+*.sql.gz
+*.dump
+*.backup
+pgdata/
+pg_log/
+*.conf
+*.pgpass
+*.pgadmin/
+
+# ----------------
 # OS generated
+# ----------------
 .DS_Store
 Thumbs.db
 *.swp
+
+# ----------------
+# IDEs
+# ----------------
+.vscode/
+.idea/
+*.iml
