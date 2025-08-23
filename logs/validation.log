@@ -22,3 +22,5 @@
 2025-08-23 22:21:35,187 - INFO - 📊 Data Quality Report saved: reports/data_quality_report.csv
 2025-08-23 22:22:49,523 - INFO - ✅ Loading latest Parquet file: data/processed/parquet/2025-08-23/customer_churn_raw_2025-08-23_22-22.parquet
 2025-08-23 22:22:49,642 - INFO - 📊 Data Quality Report saved: reports/data_quality_report.csv
+2025-08-23 23:12:28,470 - INFO - ✅ Loading latest Parquet file: data/processed/parquet/2025-08-23/customer_churn_raw_2025-08-23_23-12.parquet
+2025-08-23 23:12:28,573 - INFO - 📊 Data Quality Report saved: reports/data_quality_report.csv

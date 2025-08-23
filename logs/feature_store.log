@@ -47,3 +47,7 @@
 2025-08-23 22:23:01,702 - INFO - ✅ Feature Store & Metadata Tables Created Successfully.
 2025-08-23 22:23:05,353 - INFO - ✅ Features successfully stored in PostgreSQL.
 2025-08-23 22:23:05,362 - INFO - ✅ Feature metadata stored successfully.
+2025-08-23 23:12:37,622 - INFO - ✅ Loading transformed data from: data/transformed/2025-08-23_transformed.parquet
+2025-08-23 23:12:37,731 - INFO - ✅ Feature Store & Metadata Tables Created Successfully.
+2025-08-23 23:12:41,248 - INFO - ✅ Features successfully stored in PostgreSQL.
+2025-08-23 23:12:41,255 - INFO - ✅ Feature metadata stored successfully.
