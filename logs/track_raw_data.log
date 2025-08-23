@@ -129,3 +129,159 @@ Did you forget to 'git add'?
 /bin/sh: dvc: command not found
 
 2025-08-23 17:54:09,492 - INFO - 🚀 All dataset versions tracked & pushed successfully.
+2025-08-23 18:53:30,038 - INFO - 🚀 Starting data tracking process...
+2025-08-23 18:53:30,039 - ERROR - ❌ Directory not found: data/raw/parquet
+2025-08-23 18:53:30,071 - ERROR - ❌ ERROR: git ls-files --error-unmatch data/raw
+error: pathspec 'data/raw' did not match any file(s) known to git
+Did you forget to 'git add'?
+
+2025-08-23 18:53:30,091 - ERROR - ❌ ERROR: git ls-files --error-unmatch data/processed
+error: pathspec 'data/processed' did not match any file(s) known to git
+Did you forget to 'git add'?
+
+2025-08-23 18:53:30,097 - ERROR - ❌ ERROR: dvc add data/raw
+/bin/sh: dvc: command not found
+
+2025-08-23 18:53:30,117 - INFO - ✅ SUCCESS: git add data/raw.dvc
+2025-08-23 18:53:30,175 - ERROR - ❌ ERROR: git commit -m 'Tracked data/raw with DVC'
+
+2025-08-23 18:53:30,179 - ERROR - ❌ ERROR: dvc add data/processed
+/bin/sh: dvc: command not found
+
+2025-08-23 18:53:30,192 - INFO - ✅ SUCCESS: git add data/processed.dvc
+2025-08-23 18:53:30,208 - ERROR - ❌ ERROR: git commit -m 'Tracked data/processed with DVC'
+
+2025-08-23 18:53:30,211 - ERROR - ❌ ERROR: dvc add data/features
+/bin/sh: dvc: command not found
+
+2025-08-23 18:53:30,224 - INFO - ✅ SUCCESS: git add data/features.dvc
+2025-08-23 18:53:30,240 - ERROR - ❌ ERROR: git commit -m 'Tracked data/features with DVC'
+
+2025-08-23 18:53:30,244 - ERROR - ❌ ERROR: dvc add data/transformed
+/bin/sh: dvc: command not found
+
+2025-08-23 18:53:30,256 - INFO - ✅ SUCCESS: git add data/transformed.dvc
+2025-08-23 18:53:30,272 - ERROR - ❌ ERROR: git commit -m 'Tracked data/transformed with DVC'
+
+2025-08-23 18:53:31,215 - INFO - ✅ SUCCESS: git push origin main
+2025-08-23 18:53:31,221 - ERROR - ❌ ERROR: dvc push
+/bin/sh: dvc: command not found
+
+2025-08-23 18:53:31,222 - INFO - 🚀 All dataset versions tracked & pushed successfully.
+2025-08-23 18:58:32,399 - INFO - 🚀 Starting data tracking process...
+2025-08-23 18:58:32,400 - ERROR - ❌ Directory not found: data/raw/parquet
+2025-08-23 18:58:32,435 - ERROR - ❌ ERROR: git ls-files --error-unmatch data/raw
+error: pathspec 'data/raw' did not match any file(s) known to git
+Did you forget to 'git add'?
+
+2025-08-23 18:58:32,447 - ERROR - ❌ ERROR: git ls-files --error-unmatch data/processed
+error: pathspec 'data/processed' did not match any file(s) known to git
+Did you forget to 'git add'?
+
+2025-08-23 18:58:32,451 - ERROR - ❌ ERROR: dvc add data/raw
+/bin/sh: dvc: command not found
+
+2025-08-23 18:58:32,467 - INFO - ✅ SUCCESS: git add data/raw.dvc
+2025-08-23 18:58:32,841 - ERROR - ❌ ERROR: git commit -m 'Tracked data/raw with DVC'
+
+2025-08-23 18:58:32,845 - ERROR - ❌ ERROR: dvc add data/processed
+/bin/sh: dvc: command not found
+
+2025-08-23 18:58:32,857 - INFO - ✅ SUCCESS: git add data/processed.dvc
+2025-08-23 18:58:32,872 - ERROR - ❌ ERROR: git commit -m 'Tracked data/processed with DVC'
+
+2025-08-23 18:58:32,876 - ERROR - ❌ ERROR: dvc add data/features
+/bin/sh: dvc: command not found
+
+2025-08-23 18:58:32,888 - INFO - ✅ SUCCESS: git add data/features.dvc
+2025-08-23 18:58:32,903 - ERROR - ❌ ERROR: git commit -m 'Tracked data/features with DVC'
+
+2025-08-23 18:58:32,906 - ERROR - ❌ ERROR: dvc add data/transformed
+/bin/sh: dvc: command not found
+
+2025-08-23 18:58:32,919 - INFO - ✅ SUCCESS: git add data/transformed.dvc
+2025-08-23 18:58:32,936 - ERROR - ❌ ERROR: git commit -m 'Tracked data/transformed with DVC'
+
+2025-08-23 18:58:33,769 - INFO - ✅ SUCCESS: git push origin main
+2025-08-23 18:58:33,774 - ERROR - ❌ ERROR: dvc push
+/bin/sh: dvc: command not found
+
+2025-08-23 18:58:33,775 - INFO - 🚀 All dataset versions tracked & pushed successfully.
+2025-08-23 18:58:54,463 - INFO - 🚀 Starting data tracking process...
+2025-08-23 18:58:54,464 - ERROR - ❌ Directory not found: data/raw/parquet
+2025-08-23 18:58:54,488 - ERROR - ❌ ERROR: git ls-files --error-unmatch data/raw
+error: pathspec 'data/raw' did not match any file(s) known to git
+Did you forget to 'git add'?
+
+2025-08-23 18:58:54,501 - ERROR - ❌ ERROR: git ls-files --error-unmatch data/processed
+error: pathspec 'data/processed' did not match any file(s) known to git
+Did you forget to 'git add'?
+
+2025-08-23 18:58:54,506 - ERROR - ❌ ERROR: dvc add data/raw
+/bin/sh: dvc: command not found
+
+2025-08-23 18:58:54,522 - INFO - ✅ SUCCESS: git add data/raw.dvc
+2025-08-23 18:58:54,923 - ERROR - ❌ ERROR: git commit -m 'Tracked data/raw with DVC'
+
+2025-08-23 18:58:54,927 - ERROR - ❌ ERROR: dvc add data/processed
+/bin/sh: dvc: command not found
+
+2025-08-23 18:58:54,941 - INFO - ✅ SUCCESS: git add data/processed.dvc
+2025-08-23 18:58:54,957 - ERROR - ❌ ERROR: git commit -m 'Tracked data/processed with DVC'
+
+2025-08-23 18:58:54,960 - ERROR - ❌ ERROR: dvc add data/features
+/bin/sh: dvc: command not found
+
+2025-08-23 18:58:54,973 - INFO - ✅ SUCCESS: git add data/features.dvc
+2025-08-23 18:58:54,988 - ERROR - ❌ ERROR: git commit -m 'Tracked data/features with DVC'
+
+2025-08-23 18:58:54,991 - ERROR - ❌ ERROR: dvc add data/transformed
+/bin/sh: dvc: command not found
+
+2025-08-23 18:58:55,003 - INFO - ✅ SUCCESS: git add data/transformed.dvc
+2025-08-23 18:58:55,019 - ERROR - ❌ ERROR: git commit -m 'Tracked data/transformed with DVC'
+
+2025-08-23 18:58:55,914 - INFO - ✅ SUCCESS: git push origin main
+2025-08-23 18:58:55,919 - ERROR - ❌ ERROR: dvc push
+/bin/sh: dvc: command not found
+
+2025-08-23 18:58:55,919 - INFO - 🚀 All dataset versions tracked & pushed successfully.
+2025-08-23 19:04:59,934 - INFO - 🚀 Starting data tracking process...
+2025-08-23 19:04:59,936 - ERROR - ❌ Directory not found: data/raw/parquet
+2025-08-23 19:04:59,958 - ERROR - ❌ ERROR: git ls-files --error-unmatch data/raw
+error: pathspec 'data/raw' did not match any file(s) known to git
+Did you forget to 'git add'?
+
+2025-08-23 19:04:59,970 - ERROR - ❌ ERROR: git ls-files --error-unmatch data/processed
+error: pathspec 'data/processed' did not match any file(s) known to git
+Did you forget to 'git add'?
+
+2025-08-23 19:04:59,974 - ERROR - ❌ ERROR: dvc add data/raw
+/bin/sh: dvc: command not found
+
+2025-08-23 19:04:59,988 - INFO - ✅ SUCCESS: git add data/raw.dvc
+2025-08-23 19:05:00,409 - ERROR - ❌ ERROR: git commit -m 'Tracked data/raw with DVC'
+
+2025-08-23 19:05:00,413 - ERROR - ❌ ERROR: dvc add data/processed
+/bin/sh: dvc: command not found
+
+2025-08-23 19:05:00,425 - INFO - ✅ SUCCESS: git add data/processed.dvc
+2025-08-23 19:05:00,441 - ERROR - ❌ ERROR: git commit -m 'Tracked data/processed with DVC'
+
+2025-08-23 19:05:00,444 - ERROR - ❌ ERROR: dvc add data/features
+/bin/sh: dvc: command not found
+
+2025-08-23 19:05:00,456 - INFO - ✅ SUCCESS: git add data/features.dvc
+2025-08-23 19:05:00,472 - ERROR - ❌ ERROR: git commit -m 'Tracked data/features with DVC'
+
+2025-08-23 19:05:00,476 - ERROR - ❌ ERROR: dvc add data/transformed
+/bin/sh: dvc: command not found
+
+2025-08-23 19:05:00,488 - INFO - ✅ SUCCESS: git add data/transformed.dvc
+2025-08-23 19:05:00,503 - ERROR - ❌ ERROR: git commit -m 'Tracked data/transformed with DVC'
+
+2025-08-23 19:05:01,388 - INFO - ✅ SUCCESS: git push origin main
+2025-08-23 19:05:01,393 - ERROR - ❌ ERROR: dvc push
+/bin/sh: dvc: command not found
+
+2025-08-23 19:05:01,393 - INFO - 🚀 All dataset versions tracked & pushed successfully.

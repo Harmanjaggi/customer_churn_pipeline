@@ -15,3 +15,19 @@
 2025-08-23 17:54:04,009 - INFO - ✅ Feature Store & Metadata Tables Created Successfully.
 2025-08-23 17:54:07,637 - INFO - ✅ Features successfully stored in PostgreSQL.
 2025-08-23 17:54:07,646 - INFO - ✅ Feature metadata stored successfully.
+2025-08-23 18:53:24,410 - INFO - ✅ Loading transformed data from: data/transformed/2025-08-23_transformed.parquet
+2025-08-23 18:53:24,525 - INFO - ✅ Feature Store & Metadata Tables Created Successfully.
+2025-08-23 18:53:28,254 - INFO - ✅ Features successfully stored in PostgreSQL.
+2025-08-23 18:53:28,259 - INFO - ✅ Feature metadata stored successfully.
+2025-08-23 18:58:26,915 - INFO - ✅ Loading transformed data from: data/transformed/2025-08-23_transformed.parquet
+2025-08-23 18:58:27,030 - INFO - ✅ Feature Store & Metadata Tables Created Successfully.
+2025-08-23 18:58:31,042 - INFO - ✅ Features successfully stored in PostgreSQL.
+2025-08-23 18:58:31,057 - INFO - ✅ Feature metadata stored successfully.
+2025-08-23 18:58:49,326 - INFO - ✅ Loading transformed data from: data/transformed/2025-08-23_transformed.parquet
+2025-08-23 18:58:49,436 - INFO - ✅ Feature Store & Metadata Tables Created Successfully.
+2025-08-23 18:58:53,074 - INFO - ✅ Features successfully stored in PostgreSQL.
+2025-08-23 18:58:53,080 - INFO - ✅ Feature metadata stored successfully.
+2025-08-23 19:04:54,097 - INFO - ✅ Loading transformed data from: data/transformed/2025-08-23_transformed.parquet
+2025-08-23 19:04:54,205 - INFO - ✅ Feature Store & Metadata Tables Created Successfully.
+2025-08-23 19:04:58,135 - INFO - ✅ Features successfully stored in PostgreSQL.
+2025-08-23 19:04:58,142 - INFO - ✅ Feature metadata stored successfully.

@@ -1,0 +1,14 @@
+artifact_uri: file:///Users/harmansinghjaggi/Documents/MTech/semester2/churn/mlruns/738513550162093844/b8f4347a2652410e9f63feeb51022be9/artifacts
+end_time: 1755955418242
+entry_point_name: ''
+experiment_id: '738513550162093844'
+lifecycle_stage: active
+run_id: b8f4347a2652410e9f63feeb51022be9
+run_name: auspicious-ape-217
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1755955414857
+status: 3
+tags: []
+user_id: harmansinghjaggi

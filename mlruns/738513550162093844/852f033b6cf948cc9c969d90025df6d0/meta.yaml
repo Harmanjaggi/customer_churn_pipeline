@@ -1,0 +1,14 @@
+artifact_uri: file:///Users/harmansinghjaggi/Documents/MTech/semester2/churn/mlruns/738513550162093844/852f033b6cf948cc9c969d90025df6d0/artifacts
+end_time: 1755955724039
+entry_point_name: ''
+experiment_id: '738513550162093844'
+lifecycle_stage: active
+run_id: 852f033b6cf948cc9c969d90025df6d0
+run_name: bedecked-sow-248
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1755955719858
+status: 3
+tags: []
+user_id: harmansinghjaggi

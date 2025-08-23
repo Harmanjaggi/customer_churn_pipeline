@@ -1,0 +1,14 @@
+artifact_uri: file:///Users/harmansinghjaggi/Documents/MTech/semester2/churn/mlruns/738513550162093844/9df8f78fe98b45a1a25c9b008441888a/artifacts
+end_time: 1755956106526
+entry_point_name: ''
+experiment_id: '738513550162093844'
+lifecycle_stage: active
+run_id: 9df8f78fe98b45a1a25c9b008441888a
+run_name: redolent-moose-278
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1755956104043
+status: 3
+tags: []
+user_id: harmansinghjaggi

@@ -1,8 +1,9 @@
 artifact_uri: file:///Users/harmansinghjaggi/Documents/MTech/semester2/churn/mlruns/738513550162093844/71ac943618b84bdbb37fba8500e471e3/artifacts
+deleted_time: 1755952271248
 end_time: 1755951528355
 entry_point_name: ''
 experiment_id: '738513550162093844'
-lifecycle_stage: active
+lifecycle_stage: deleted
 run_id: 71ac943618b84bdbb37fba8500e471e3
 run_name: handsome-stork-56
 source_name: ''
