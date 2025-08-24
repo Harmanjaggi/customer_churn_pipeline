@@ -1,6 +1,6 @@
 outs:
-- md5: 4add544af0b82765c8e45f8feceb86f8.dir
-  size: 8983839
-  nfiles: 5
+- md5: e0228ded93101e9ad6eb139e75262c8b.dir
+  size: 9224582
+  nfiles: 6
   hash: md5
   path: processed
