@@ -1,6 +1,0 @@
-outs:
-- md5: cf610a85e77f1eecd228598ff32ffa42.dir
-  size: 932256
-  nfiles: 3
-  hash: md5
-  path: transformed
