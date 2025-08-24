@@ -1,6 +1,6 @@
 outs:
-- md5: 479094d67574cce28e5816401a468dad.dir
-  size: 631752
-  nfiles: 2
+- md5: fed62073add30e39352f3eb66ffb3e7e.dir
+  size: 947575
+  nfiles: 3
   hash: md5
   path: transformed
