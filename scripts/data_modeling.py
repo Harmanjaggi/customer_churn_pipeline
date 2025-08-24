@@ -40,19 +40,6 @@ def load_features():
 def train_model(df):
     """Trains different models and logs results in MLflow."""
 
-    # Convert all boolean-like strings to integers
-    bool_cols = df.select_dtypes(include="object").columns
-    for col in bool_cols:
-        df[col] = df[col].map({
-            "true": 1, "false": 0, 
-            "Yes": 1, "No": 0, 
-            "No internet service": 0, 
-            "No phone service": 0
-        }).fillna(df[col])  # leave numeric columns unchanged
-
-    # Ensure all columns are numeric except target
-    df = df.apply(pd.to_numeric, errors='ignore')
-
     # Define Target & Features
     X = df.drop(columns=["Churn"])
     y = df["Churn"].astype(int)  # ensure target is numeric

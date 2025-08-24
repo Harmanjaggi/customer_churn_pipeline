@@ -39,13 +39,19 @@ def load_data():
     return df
 
 def transform_data(df):
-    """Feature Engineering & Final Transformations."""
-
     # ✅ 1️⃣ Recency Score (More recent = Higher score)
     df["last_purchase_recency"] = df["tenure"].apply(lambda x: 1 / (x + 1))
 
+    # ✅ Convert bool → int for service columns
+    service_cols = [col for col in df.columns if 
+                    "MultipleLines" in col or 
+                    "InternetService" in col or 
+                    "OnlineSecurity" in col or 
+                    "OnlineBackup" in col]
+    if service_cols:
+        df[service_cols] = df[service_cols].astype(int)
+
     # ✅ 2️⃣ Engagement Score (Sum of subscribed services → Already encoded as 0/1)
-    service_cols = [col for col in df.columns if "OnlineSecurity" in col or "OnlineBackup" in col or "PhoneService" in col or "MultipleLines" in col]
     if service_cols:
         df["engagement_score"] = df[service_cols].sum(axis=1)
         df["total_services_used"] = df[service_cols].sum(axis=1)
@@ -55,9 +61,14 @@ def transform_data(df):
         df["high_support_calls"] = np.where(df["OnlineSecurity_Yes"] == 0, 1, 0)
 
     # ✅ Scaling Numerical Features (Min-Max Scaling)
-    numerical_cols = df.select_dtypes(include=["int64", "float64"]).columns.tolist()
-    minmax_scaler = MinMaxScaler()
-    df[numerical_cols] = minmax_scaler.fit_transform(df[numerical_cols])
+    # Exclude binary/service columns + derived flags from scaling
+    binary_cols = service_cols + ["engagement_score", "total_services_used", "high_support_calls"]
+    numerical_cols = [col for col in df.select_dtypes(include=["int64", "float64"]).columns
+                      if col not in binary_cols + ["Churn"]]  # also keep Churn untouched
+
+    if numerical_cols:
+        minmax_scaler = MinMaxScaler()
+        df[numerical_cols] = minmax_scaler.fit_transform(df[numerical_cols])
 
     logging.info("✅ Data Transformation Completed Successfully.")
     print("✅ Data Transformation Completed Successfully.")
@@ -115,6 +126,10 @@ def store_in_sql(df):
     for _, row in df.iterrows():
         cols = list(row.index)
         values = [row[col] for col in cols]
+
+        # 🔑 Convert numpy types → Python types
+        values = [v.item() if hasattr(v, "item") else v for v in values]
+
         insert_sql = sql.SQL("INSERT INTO {} ({}) VALUES ({})").format(
             sql.Identifier(table_name),
             sql.SQL(', ').join(map(sql.Identifier, cols)),
