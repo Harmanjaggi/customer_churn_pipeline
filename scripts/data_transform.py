@@ -1,3 +1,8 @@
+try:
+    from scripts.db_config import get_db_config
+except ImportError:
+    from db_config import get_db_config
+
 import pandas as pd
 import numpy as np
 import psycopg2
@@ -88,13 +93,7 @@ def save_transformed_data(df):
 
 def store_in_sql(df):
     """Stores transformed data into PostgreSQL."""
-    conn = psycopg2.connect(
-        host="localhost",
-        dbname="customer_churn_db",
-        user="churn_user",
-        password="REDACTED_SECRET",
-        port=5432
-    )
+    conn = psycopg2.connect(**get_db_config())
     cursor = conn.cursor()
     
     table_name = "customer_churn_transformed"

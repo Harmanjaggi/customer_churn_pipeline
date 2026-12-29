@@ -1,3 +1,8 @@
+try:
+    from scripts.db_config import get_db_config
+except ImportError:
+    from db_config import get_db_config
+
 import pandas as pd
 import psycopg2
 from psycopg2 import sql
@@ -16,21 +21,8 @@ logging.basicConfig(
 
 # ✅ Define Paths
 PARQUET_DIR = "data/transformed/"
-DB_HOST = "localhost"
-DB_NAME = "customer_churn_db"
-DB_USER = "churn_user"
-DB_PASSWORD = "REDACTED_SECRET"
-DB_PORT = 5432
-
 def get_db_connection():
-    conn = psycopg2.connect(
-        host=DB_HOST,
-        dbname=DB_NAME,
-        user=DB_USER,
-        password=DB_PASSWORD,
-        port=DB_PORT
-    )
-    return conn
+    return psycopg2.connect(**get_db_config())
 
 def load_transformed_data():
     """Loads the latest transformed Parquet file."""

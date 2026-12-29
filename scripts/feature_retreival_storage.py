@@ -1,3 +1,8 @@
+try:
+    from scripts.db_config import get_db_config
+except ImportError:
+    from db_config import get_db_config
+
 import psycopg2
 import pandas as pd
 import os
@@ -11,13 +16,7 @@ os.makedirs(FEATURE_DIR, exist_ok=True)
 def get_db_connection():
     """Establishes a connection to PostgreSQL."""
     try:
-        conn = psycopg2.connect(
-            host="localhost",
-            database="customer_churn_db",
-            user="churn_user",
-            password="REDACTED_SECRET",
-            port=5432
-        )
+        conn = psycopg2.connect(**get_db_config())
         return conn
     except Exception as e:
         print(f"❌ Database Connection Error: {str(e)}")
